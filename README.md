@@ -3,7 +3,7 @@ My prototype CW Doppler Radar.
 
 ### Tech Stack
  - ADALM-Pluto SDR, modified for increased bandwidth and maximum operating frequency + U.FL to SMA connector for injecting clock signal.
- - Leo Bodnar Mini GPSDO to generate perfect 40MHz clock signal
+ - ~~Leo Bodnar Mini GPSDO to generate perfect 40MHz clock signal~~
  - 2 of Maarten Baert's open source design 9.4dBi triple-feed patch antennas
  - GNU Radio Companion
 
