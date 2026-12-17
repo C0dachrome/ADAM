@@ -12,8 +12,10 @@ The way I will implement this system is still up in the air as I work on fine-tu
 
 ### Changes and Fixes
  - [ ] Possible pivot to 2 SDRs instead of 1 to prevent internal TX/RX crosstalk
- - [ ] Phase out GPSDO, repurpose for FMCW projects where phase alignment is critical
+ - [X] Phase out GPSDO, repurpose for FMCW projects where phase alignment is critical
  - [ ] Simulation for calculating ideal setup
+ - [ ] Neural network gesture detection: Agitation, Rest, Pacing/Repetitive Movement, Falls
+ - [ ] Phase out ADALM-Pluto in favor of FMCW-capable radar evaluation board
 
 ### Project Demonstration
 ![Radar Demoing Motion Detection](assets/DemoGif.gif)
